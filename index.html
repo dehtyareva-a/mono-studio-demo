@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MONO STUDIO — независимая дизайн-студия. Создаём айдентику, сайты и графику.">
+  <meta name="theme-color" content="#211f1e">
+  <title>MONO STUDIO — независимая дизайн-студия</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="MONO STUDIO, в начало"><i aria-hidden="true"></i> MONO<span>STUDIO</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню<span aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#about">О студии</a>
+        <a href="#work">Проекты</a>
+        <a href="#services">Услуги</a>
+        <a href="#process">Процесс</a>
+        <a class="nav-contact" href="#contact">Обсудить проект</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Пластика главного экрана целиком нарисована в SVG. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <svg class="hero-art" viewBox="0 0 760 640" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="stone" x1="140" y1="110" x2="653" y2="530" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#f0ebe3"/><stop offset=".24" stop-color="#b9b3a9"/><stop offset=".49" stop-color="#827b72"/><stop offset=".65" stop-color="#d5cdc0"/><stop offset="1" stop-color="#504a44"/>
+            </linearGradient>
+            <linearGradient id="fold" x1="283" y1="134" x2="557" y2="418" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#eee8dd"/><stop offset=".48" stop-color="#938a7e"/><stop offset="1" stop-color="#302b28"/>
+            </linearGradient>
+            <linearGradient id="shade" x1="278" y1="350" x2="612" y2="494" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#2a2522"/><stop offset=".56" stop-color="#7c7368"/><stop offset="1" stop-color="#bbb0a0"/>
+            </linearGradient>
+            <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch" result="noise"/>
+              <feColorMatrix in="noise" type="saturate" values="0"/>
+              <feComposite in2="SourceGraphic" operator="in"/>
+              <feBlend in2="SourceGraphic" mode="soft-light"/>
+            </filter>
+            <radialGradient id="halo">
+              <stop stop-color="#615951" stop-opacity=".53"/><stop offset="1" stop-color="#615951" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="432" cy="322" rx="322" ry="306" fill="url(#halo)"/>
+          <g opacity=".24" stroke="#938a80">
+            <circle cx="430" cy="310" r="248" stroke-dasharray="2 7"/>
+            <path d="M430 44v532M165 310h530"/>
+          </g>
+          <g class="hero-figure">
+            <g filter="url(#grain)">
+              <path d="M274 453c-91-28-126-101-112-181 20-112 139-208 267-225 112-15 209 38 223 124 17 106-77 214-206 263-66 25-122 33-172 19Zm103-119c61-6 146-51 170-96 15-27 4-50-33-52-54-4-129 25-170 66-39 39-35 89 33 82Z" fill="url(#stone)" fill-rule="evenodd"/>
+              <path d="M332 115c48-35 98-59 155-68 82 0 147 40 163 106 9 40 0 70-12 98-25-48-76-77-146-78-90 0-160 48-190 100-26 45-18 83 21 112-80-15-110-70-81-141 16-42 47-88 90-129Z" fill="url(#fold)"/>
+              <path d="M323 385c-39-29-47-67-21-112 18-31 50-57 89-75-58 15-121 62-145 103-44 76-5 149 79 170 114 28 244-25 302-111 34-51 36-92 11-109-43 71-146 125-228 137-35 5-65 4-87-3Z" fill="url(#shade)"/>
+              <path d="M162 277c-15 81 25 139 102 172 49 21 107 29 177 15 83-16 153-57 186-104-40 92-148 171-260 181-113 10-205-52-224-142-10-47-2-88 19-122Z" fill="url(#stone)"/>
+            </g>
+            <path d="M170 262C218 144 360 51 482 46m-213 403c117 45 280-13 355-89" stroke="#ede7de" stroke-opacity=".44"/>
+          </g>
+        </svg>
+        <p class="eyebrow hero-label intro" style="--delay: 0ms">Независимая дизайн-студия</p>
+        <div class="hero-headline">
+          <h1 id="hero-title" class="intro" style="--delay: 100ms">MONO<span> STUDIO</span></h1>
+          <p class="hero-caption intro" style="--delay: 200ms">Создаём айдентику и сайты для брендов с характером.</p>
+        </div>
+        <div class="hero-bottom intro" style="--delay: 280ms">
+          <a class="button button-light magnetic" href="#work">Смотреть проекты</a>
+          <span class="hero-specialties">Айдентика · Веб-дизайн · Графика</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap about" id="about" aria-labelledby="about-title">
+      <div class="section-grid">
+        <p class="eyebrow section-label" data-reveal>О студии</p>
+        <div data-reveal>
+          <h2 class="display" id="about-title">У каждой идеи<br> <em>своя форма.</em></h2>
+          <div class="about-copy">
+            <p>MONO STUDIO — независимая дизайн-студия на стыке графики и цифрового дизайна. Работаем с культурными проектами, архитектурными бюро и небольшими брендами.</p>
+            <p>Начинаем с разговора о задаче, а затем собираем визуальный язык, которым команда сможет пользоваться каждый день.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-grid section-heading" data-reveal>
+          <p class="eyebrow section-label">Портфолио</p>
+          <h2 class="display" id="work-title">Избранные <em>проекты</em></h2>
+        </div>
+        <div class="project-grid">
+          <article class="project project-sreda" data-reveal>
+            <figure>
+              <div class="project-art">
+                <svg viewBox="0 0 780 540" role="img" aria-labelledby="sreda-art" preserveAspectRatio="xMidYMid slice">
+                  <title id="sreda-art">Тиснёная обложка каталога архитектурного бюро «Среда»</title>
+                  <defs>
+                    <linearGradient id="sreda-bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#c5beb0"/><stop offset="1" stop-color="#7d776d"/></linearGradient>
+                    <linearGradient id="sreda-cover" x2="1" y2="1"><stop stop-color="#ece7db"/><stop offset="1" stop-color="#ada698"/></linearGradient>
+                    <filter id="sreda-shadow"><feDropShadow dx="7" dy="24" stdDeviation="20" flood-color="#332d26" flood-opacity=".56"/></filter>
+                  </defs>
+                  <path fill="url(#sreda-bg)" d="M0 0h780v540H0z"/>
+                  <path fill="#eee7d9" opacity=".16" d="M0 0h530L188 540H0z"/>
+                  <g transform="translate(205 80) rotate(-12 205 183)" filter="url(#sreda-shadow)">
+                    <rect x="2" y="12" width="370" height="370" rx="2" fill="#6a645b"/>
+                    <path d="M9 356h352v20H9z" fill="#b9b1a2"/>
+                    <rect width="370" height="366" rx="2" fill="url(#sreda-cover)"/>
+                    <path d="M20 0v366" stroke="#837d72" opacity=".5"/>
+                    <g transform="translate(69 113)" fill="none" stroke="#777063">
+                      <path d="M0 114 108 53l119 62-106 62zm0-27L108 26l119 62-106 62zm0-26L108 0l119 61-106 62z"/>
+                      <path d="M0 61v53m108-114v53m119 8v54m-106 8v54"/>
+                    </g>
+                    <text x="52" y="67" font-family="Georgia, serif" font-size="31" letter-spacing="8" fill="#423c34">СРЕДА</text>
+                    <text x="54" y="329" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#4a4138">АРХИТЕКТУРНОЕ БЮРО</text>
+                  </g>
+                </svg>
+              </div>
+              <figcaption class="project-caption">
+                <h3>Среда</h3><span>Айдентика</span>
+                <p>Визуальная система архитектурного бюро на основе планов и чертежей.</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="project project-ton" data-reveal>
+            <figure>
+              <div class="project-art">
+                <svg viewBox="0 0 570 650" role="img" aria-labelledby="ton-art" preserveAspectRatio="xMidYMid slice">
+                  <title id="ton-art">Чёрный плакат фестиваля «Тон» со светлыми линиями звуковой волны</title>
+                  <defs>
+                    <linearGradient id="ton-bg"><stop stop-color="#2f2c29"/><stop offset="1" stop-color="#514b45"/></linearGradient>
+                    <linearGradient id="ton-lines" x1="0" x2="1"><stop stop-color="#736c64"/><stop offset=".52" stop-color="#eee5d9"/><stop offset="1" stop-color="#847b70"/></linearGradient>
+                    <path id="ton-wave" d="M-65 0C48 45 75 55 130 29S188-56 239-36 309 63 423 6"/>
+                    <clipPath id="ton-clip"><path d="M0 0h350v493H0z"/></clipPath>
+                  </defs>
+                  <path fill="url(#ton-bg)" d="M0 0h570v650H0z"/>
+                  <g transform="translate(110 79) rotate(7 175 246)">
+                    <path d="M10 15h356v500H10z" fill="#1e1b19" opacity=".52"/>
+                    <path d="M0 0h350v493H0z" fill="#171615"/>
+                    <g clip-path="url(#ton-clip)" stroke="url(#ton-lines)" fill="none">
+                      <use href="#ton-wave" y="206"/><use href="#ton-wave" y="215"/><use href="#ton-wave" y="224"/><use href="#ton-wave" y="233"/><use href="#ton-wave" y="242"/><use href="#ton-wave" y="251"/><use href="#ton-wave" y="260"/><use href="#ton-wave" y="269"/><use href="#ton-wave" y="278"/><use href="#ton-wave" y="287"/><use href="#ton-wave" y="296"/><use href="#ton-wave" y="305"/><use href="#ton-wave" y="314"/><use href="#ton-wave" y="323"/>
+                    </g>
+                    <text x="24" y="81" font-family="Arial, sans-serif" font-weight="bold" font-size="79" letter-spacing="-6" fill="#eee8de">ТОН</text>
+                    <path d="M25 406h300" stroke="#8b8177"/>
+                    <text x="25" y="440" font-family="Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#eee8de">ФЕСТИВАЛЬ НОВОЙ МУЗЫКИ</text>
+                  </g>
+                </svg>
+              </div>
+              <figcaption class="project-caption">
+                <h3>Тон</h3><span>Графика</span>
+                <p>Серия афиш, где рисунок звуковой волны меняется от события к событию.</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="project project-gran" data-reveal>
+            <figure>
+              <div class="project-art">
+                <svg viewBox="0 0 1060 620" role="img" aria-labelledby="gran-art" preserveAspectRatio="xMidYMid slice">
+                  <title id="gran-art">Макет цифрового каталога керамики «Грань»</title>
+                  <defs>
+                    <linearGradient id="gran-bg" x2="1" y2="1"><stop stop-color="#aaa59c"/><stop offset="1" stop-color="#e0dbd1"/></linearGradient>
+                    <linearGradient id="gran-vase" x2="1" y2=".3"><stop stop-color="#5a5148"/><stop offset=".39" stop-color="#b1a397"/><stop offset=".62" stop-color="#d1c5ba"/><stop offset="1" stop-color="#82766c"/></linearGradient>
+                    <filter id="gran-shadow"><feDropShadow dx="12" dy="18" stdDeviation="21" flood-color="#464039" flood-opacity=".42"/></filter>
+                  </defs>
+                  <path fill="url(#gran-bg)" d="M0 0h1060v620H0z"/>
+                  <g transform="translate(182 101)" filter="url(#gran-shadow)">
+                    <rect width="696" height="418" rx="8" fill="#efebe3"/>
+                    <path d="M0 45h696" stroke="#c1b9ae"/>
+                    <circle cx="24" cy="23" r="4" fill="#776e64"/><circle cx="38" cy="23" r="4" fill="#a49b90"/><circle cx="52" cy="23" r="4" fill="#c1b9ae"/>
+                    <text x="39" y="110" font-family="Arial, sans-serif" font-size="13" letter-spacing="3" fill="#4c453e">КЕРАМИКА</text>
+                    <text x="35" y="233" font-family="Georgia, serif" font-size="96" letter-spacing="-5" fill="#302b26">Грань</text>
+                    <path d="M41 293h129m-129 13h99" stroke="#8f857b"/>
+                    <rect x="373" y="74" width="291" height="314" fill="#c8bfb4"/>
+                    <ellipse cx="527" cy="342" rx="105" ry="16" fill="#645951" opacity=".25"/>
+                    <path d="M483 116h80c-12 31-5 51 23 71 30 22 44 66 25 112-24 54-142 58-174 4-27-46-10-92 21-115 27-19 35-45 25-72Z" fill="url(#gran-vase)"/>
+                    <ellipse cx="523" cy="116" rx="40" ry="9" fill="#665b52"/>
+                    <path d="M446 208c-15 23-20 61-4 86m19-107c-20 36-25 89-2 123m106-137c26 29 40 87 18 135" fill="none" stroke="#eee5d9" opacity=".28"/>
+                  </g>
+                </svg>
+              </div>
+              <figcaption class="project-caption">
+                <h3>Грань</h3><span>Веб-дизайн</span>
+                <p>Цифровой каталог керамики с акцентом на форму и фактуру предметов.</p>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section wrap" id="services" aria-labelledby="services-title">
+      <div class="section-grid">
+        <p class="eyebrow section-label" data-reveal>Услуги</p>
+        <div>
+          <h2 class="display" id="services-title" data-reveal>Что мы <em>делаем</em></h2>
+          <!-- Нативные раскрывающиеся блоки работают без JavaScript. -->
+          <div class="service-list" data-reveal>
+            <details open>
+              <summary>Айдентика</summary>
+              <p>Логотип, типографика, цветовая система и правила их использования. Показываем, как стиль работает на упаковке, в соцсетях и на других носителях бренда.</p>
+            </details>
+            <details>
+              <summary>Веб-дизайн</summary>
+              <p>Проектируем лендинги, сайты-портфолио и каталоги. Собираем структуру, готовим адаптивные макеты и описываем интерактивные состояния для разработки.</p>
+            </details>
+            <details>
+              <summary>Графический дизайн</summary>
+              <p>Разрабатываем афиши, обложки, каталоги и редакционные макеты. Готовим файлы для печати и цифровых форматов.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-grid section-heading" data-reveal>
+          <p class="eyebrow section-label">Процесс</p>
+          <h2 class="display" id="process-title">Как мы <em>работаем</em></h2>
+        </div>
+        <ol class="steps">
+          <li data-reveal><h3>Знакомство</h3><p>Обсуждаем задачу, аудиторию и ограничения. Согласуем объём работы и сроки.</p></li>
+          <li data-reveal><h3>Концепция</h3><p>Предлагаем визуальное направление и показываем, как оно работает на примерах.</p></li>
+          <li data-reveal><h3>Дизайн</h3><p>Развиваем выбранное направление, собираем макеты и уточняем детали вместе с вами.</p></li>
+          <li data-reveal><h3>Передача</h3><p>Передаём исходники, готовые файлы и инструкции для дальнейшей работы.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap section-grid">
+        <p class="eyebrow section-label" data-reveal>Контакты</p>
+        <div data-reveal>
+          <h2 class="display" id="contact-title">Расскажите<br> <em>о вашем проекте.</em></h2>
+          <p class="contact-copy">Напишите, что вы хотите сделать и когда планируете запуск.</p>
+          <div class="contact-actions">
+            <a class="button button-light magnetic" id="studio-email" href="mailto:hello@monostudio.example">hello@monostudio.example</a>
+            <button type="button" class="copy-button" hidden>Скопировать адрес</button>
+            <p class="copy-status" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#top" aria-label="MONO STUDIO, в начало"><i aria-hidden="true"></i> MONO<span>STUDIO</span></a>
+      <p>Концепт дизайн-студии. Проекты и адрес вымышлены.</p>
+      <a class="back-top" href="#top">В начало</a>
+    </div>
+  </footer>
+</body>
+</html>
